@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <file>tests/BinarySearchTest.php</file>
+        </testsuite>
+        <testsuite name="Feature">
+            <file>tests/RateLimiterTest.php</file>
+            <file>tests/BatchImportCommandTest.php</file>
+        </testsuite>
+    </testsuites>
+</phpunit>
