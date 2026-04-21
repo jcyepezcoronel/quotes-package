@@ -5,7 +5,7 @@ The easiest way to run the package is with Docker
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/jcyepezcoronel/quotes-package.git
 cd package
 ```
 
